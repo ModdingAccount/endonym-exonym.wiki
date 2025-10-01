@@ -46,7 +46,8 @@ For these, you only have to put in the renaming under the relevant section of `r
 </div>
 
 <div align="center">
-![An Example of Sole English-Native Renaming Code - Part 2](https://imgur.com/wCXIBkl.png)<br/>
+![An Example of Sole English-Native Renaming Code - Part 2](https://imgur.com/wCXIBkl.png)
+![]()<br/>
 </div>
 
 Code-wise, the difference with these is that their scripts are only executed when the endo-exo button is clicked - not when states switch control in addition to the former as the others are because there is no need.
