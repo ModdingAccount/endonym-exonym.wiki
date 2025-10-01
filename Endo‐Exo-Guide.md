@@ -42,11 +42,11 @@ From here, things differ depending on the category.
 For these, you only have to put in the renaming under the relevant section of `rename_button_scripted_effects`, no conditional statements other than a single one for renames that only happen in endonym mode but not default.
 
 <div align="center">
-![An Example of Sole English-Native Renaming Code](https://imgur.com/klROT1Z.png)<br/>
+<img width="512" height="332" alt="image" src="https://github.com/user-attachments/assets/ea0af90a-d8ae-4935-bfa9-a8956b599afb" /><br/>
 </div>
 
 <div align="center">
-![An Example of Sole English-Native Renaming Code - Part 2](https://imgur.com/wCXIBkl.png)<br/>
+<img width="881" height="567" alt="image" src="https://github.com/user-attachments/assets/07a0f582-8b50-44af-9611-1ea49075ffac" /><br/>
 </div>
 
 Code-wise, the difference with these is that their scripts are only executed when the endo-exo button is clicked - not when states switch control in addition to the former as the others are because there is no need.
@@ -81,7 +81,7 @@ Copy the state’s scripted effect block in `state_control_[region]_effects.txt`
 The reason for this duplicate is to reduce the checks the game engine must perform when you switch endo-exo modes; it only has to run one large effect rather than hundreds of effects that require a prior check each.
 
 <div align="center">
-![An Example of State Renaming Code](https://imgur.com/klROT1Z.png)<br/>
+<img width="953" height="551" alt="image" src="https://github.com/user-attachments/assets/d3d8c5a3-241a-4a09-952f-1a03ba0b3b36" /><br/>
 </div>
 
 <div align="center">
