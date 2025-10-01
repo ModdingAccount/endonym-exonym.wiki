@@ -15,6 +15,8 @@ Any uncertainties like this should preferably be considered before work on an ar
 
 The relevant files involved are `common/scripted_effects/rename_button_scripted_effects.txt`, `scripted_effects/state_control_[relevant region]_effects.txt`, and the `history file of the specific state`.
 
+Note: For the state_control_[region]_effects.txt, the files can be organized however one wishes, whether based on spheres of influence as in the case of TNO or simply geographical areas like Europe, Asia etc.
+
 ## **STEP 1: Determine which type of endo-exo code applies.** 
 Depending on the situation, the code needed differs. Falls into one of 3 categories based on the renamings inside the state:
 
