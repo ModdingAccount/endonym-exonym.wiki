@@ -42,12 +42,11 @@ From here, things differ depending on the category.
 For these, you only have to put in the renaming under the relevant section of `rename_button_scripted_effects`, no conditional statements other than a single one for renames that only happen in endonym mode but not default.
 
 <div align="center">
-![An Example of Sole English-Native Renaming Code](https://imgur.com/v5vuY28.png)<br/>
+![An Example of Sole English-Native Renaming Code](https://imgur.com/klROT1Z.png)<br/>
 </div>
 
 <div align="center">
-![An Example of Sole English-Native Renaming Code - Part 2](https://imgur.com/wCXIBkl.png)
-![]()<br/>
+![An Example of Sole English-Native Renaming Code - Part 2](https://imgur.com/wCXIBkl.png)<br/>
 </div>
 
 Code-wise, the difference with these is that their scripts are only executed when the endo-exo button is clicked - not when states switch control in addition to the former as the others are because there is no need.
