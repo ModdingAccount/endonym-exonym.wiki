@@ -42,11 +42,11 @@ From here, things differ depending on the category.
 For these, you only have to put in the renaming under the relevant section of `rename_button_scripted_effects`, no conditional statements other than a single one for renames that only happen in endonym mode but not default.
 
 <div align="center">
-<img width="512" height="332" alt="image" src="https://github.com/user-attachments/assets/ea0af90a-d8ae-4935-bfa9-a8956b599afb" /><br/>
+<img width="953" height="551" alt="image" src="https://github.com/user-attachments/assets/cf6befab-ef4e-4d72-b5e7-b8c7b1e10d1d" /><br/>
 </div>
 
 <div align="center">
-<img width="881" height="567" alt="image" src="https://github.com/user-attachments/assets/07a0f582-8b50-44af-9611-1ea49075ffac" /><br/>
+<img width="1105" height="320" alt="image" src="https://github.com/user-attachments/assets/882cdea9-c07b-4db8-acbd-1161238e98b5" /><br/>
 </div>
 
 Code-wise, the difference with these is that their scripts are only executed when the endo-exo button is clicked - not when states switch control in addition to the former as the others are because there is no need.
@@ -81,11 +81,11 @@ Copy the state’s scripted effect block in `state_control_[region]_effects.txt`
 The reason for this duplicate is to reduce the checks the game engine must perform when you switch endo-exo modes; it only has to run one large effect rather than hundreds of effects that require a prior check each.
 
 <div align="center">
-<img width="953" height="551" alt="image" src="https://github.com/user-attachments/assets/d3d8c5a3-241a-4a09-952f-1a03ba0b3b36" /><br/>
+<img width="881" height="567" alt="image" src="https://github.com/user-attachments/assets/07a0f582-8b50-44af-9611-1ea49075ffac" /><br/>
 </div>
 
 <div align="center">
-![An Example of State Renaming Code - Part 2](https://imgur.com/RS6uR33.png)<br/>
+<img width="512" height="332" alt="image" src="https://github.com/user-attachments/assets/ea0af90a-d8ae-4935-bfa9-a8956b599afb" /><br/>
 </div>
 
 ---
