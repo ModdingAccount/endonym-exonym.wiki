@@ -81,11 +81,11 @@ Copy the state’s scripted effect block in `state_control_[region]_effects.txt`
 The reason for this duplicate is to reduce the checks the game engine must perform when you switch endo-exo modes; it only has to run one large effect rather than hundreds of effects that require a prior check each.
 
 <div align="center">
-<img width="881" height="567" alt="image" src="https://github.com/user-attachments/assets/07a0f582-8b50-44af-9611-1ea49075ffac" /><br/>
+<img width="512" height="332" alt="image" src="https://github.com/user-attachments/assets/ea0af90a-d8ae-4935-bfa9-a8956b599afb" /><br/>
 </div>
 
 <div align="center">
-<img width="512" height="332" alt="image" src="https://github.com/user-attachments/assets/ea0af90a-d8ae-4935-bfa9-a8956b599afb" /><br/>
+<img width="881" height="567" alt="image" src="https://github.com/user-attachments/assets/07a0f582-8b50-44af-9611-1ea49075ffac" /><br/>
 </div>
 
 ---
@@ -148,7 +148,7 @@ This ensures that an Endo-Exo interaction for one language will work for all cou
 The arrays can be located in the `TNO_endo_exo_names_init` effect in the `rename_button_scripted_effects.txt` file. The array where a country belongs to should be based on its situation at the start of the game. 
 
 <div align="center">
-![An Example of Language Array Implementation Code](https://imgur.com/Q9IG2Qn.png)<br/>
+<img width="347" height="261" alt="image" src="https://github.com/user-attachments/assets/3c389e7a-6749-48d8-8323-fdbb91ea4179" /><br/>
 <i>Countries that also appear later on should be included in the array.</i><br/><br/>
 </div>
 
@@ -158,19 +158,19 @@ Use this format and change the array based on the language that the Endo-Exo int
 
 `controller = { is_in_array = { global.[language]_names = THIS } }`
 <div align="center">
-![An Example of Language Array Implementation Code - Part 2](https://imgur.com/4qS0NQg.png)<br/>
+<img width="595" height="790" alt="image" src="https://github.com/user-attachments/assets/c94b0e95-a783-45ec-90e5-68d126a57ab9" /><br/>
 <i>For rename_button_scripted_effects.txt</i><br/><br/>
 </div>
 
 <div align="center">
-![An Example of Language Array Implementation Code - Part 3](https://imgur.com/UzFOdVR.png)<br/>
+<img width="583" height="880" alt="image" src="https://github.com/user-attachments/assets/b040a920-b7b7-45cc-a64c-ad7dd9c16052" /><br/>
 <i>For state_control_[region]_effects.txt</i><br/><br/>
 </div>
 
 Note: If further distinction between owners from one language array is still required, one can utilize the format below to make separate Endo-Exo interactions for each potential owner.
 
 <div align="center">
-![An Example of Language Array Implementation Code - Part 4](https://imgur.com/5NoLBi7.png)<br/>
+<img width="586" height="835" alt="image" src="https://github.com/user-attachments/assets/524e94ff-861c-44a5-a270-ffc072e6fd8c" /><br/>
 </div>
 
 --- 
@@ -184,21 +184,19 @@ Should a country's situation change such that their primary language changes as 
 The format for this code is `TNO_endo_exo_add_[language]_names` or `TNO_endo_exo_remove_[language]_names`.
 
 <div align="center">
-![An Example of Language Array Implementation Code - Part 5](https://imgur.com/ovcsqpN.png)<br/>
+<img width="333" height="209" alt="image" src="https://github.com/user-attachments/assets/fbd8c2c0-442c-4cbd-a317-3f150ceffa2f" /><br/>
 <i>For adding a country to a language array</i><br/><br/>
 </div>
 
 <div align="center">
-![An Example of Language Array Implementation Code - Part 5](https://imgur.com/6UTrDYn.png)<br/>
+<img width="454" height="334" alt="image" src="https://github.com/user-attachments/assets/d228e692-8bee-4bfe-ae7e-a100113554c3" /><br/>
 <i>For removing a country to a language array</i><br/><br/>
 </div>
 
 <div align="center">
-![An Example of Language Array Implementation Code - Part 6](https://imgur.com/nVXYhGs.png)<br/>
+<img width="537" height="159" alt="image" src="https://github.com/user-attachments/assets/be4b1cbe-2393-418f-ac1b-31a3e3d5ddf6" /><br/>
 <i>A country can be simultaneously removed and added to different arrays as well</i><br/><br/>
 </div>
-
-### Note: The language arrays are also utilized for the Admin Title system, which can be read up about in this [link](empty).
 
 ---
 
@@ -215,11 +213,11 @@ See `SOLE ENGLISH-NATIVE` renaming entry.
 A variant of the `SOLE ENGLISH-NATIVE` renaming which follows the same rules except for the fact the state has the potential to be owned by another country, meaning the English/native distinction cannot occur when it is not owned by its native country. In this scenario, an edited version of the `STATE` renaming format must be used to ensure that this distinction is accounted for.
 
 <div align="center">
-![An Example of English-Native Owner Swap Renaming Code](https://imgur.com/OjaLiV8.png)<br/>
+<img width="377" height="221" alt="image" src="https://github.com/user-attachments/assets/76953226-d07c-45c4-bb6f-d4001c8c0527" /><br/>
 <i>For rename_button_scripted_effects.txt</i><br/><br/>
 </div>
 <div align="center">
-![An Example of English-Native Owner Swap Renaming Code - Part 2](https://imgur.com/HKiDIIr.png)<br/>
+<img width="366" height="223" alt="image" src="https://github.com/user-attachments/assets/668ee7c4-4e1d-410f-9f9a-a204766a0dcb" /><br/>
 <i>For state_control_[region]_effects.txt</i><br/><br/>
 </div>
 
@@ -231,15 +229,15 @@ Note: Don't forget to put the `state_renamings` flag in the respective state's f
 See `STATES NAMED AFTER A CITY` entry.
 
 <div align="center">
-![An Example of City-Based States Renaming Code](https://imgur.com/ezs4unS.png)<br/>
+<img width="550" height="158" alt="image" src="https://github.com/user-attachments/assets/52692b4d-6732-42e7-a260-8e2775a9cc63" /><br/>
 <i>For if the state doesn't change owners; similar to 'SOLE ENGLISH-NATIVE' renamings</i><br/><br/>
 </div>
 
 <div align="center">
-![An Example of City-Based States Renaming Code - Part 2](https://imgur.com/W1Ks2G2.png)<br/>
+<img width="610" height="664" alt="image" src="https://github.com/user-attachments/assets/ba7fdc35-271d-4064-bdb9-343f7eacbb28" /><br/>
 </div>
 <div align="center">
-![An Example of City-Based States Renaming Code - Part 3](https://imgur.com/jUk222R.png)<br/>
+<img width="586" height="704" alt="image" src="https://github.com/user-attachments/assets/2cc72146-f564-4e62-9b44-06e9effd6790" /><br/>
 <i>For if the state also changes names depending on the owner</i><br/><br/>
 </div>
 
@@ -258,11 +256,12 @@ Case-by-case basis. Generally if a geographic feature is better known in its nat
 </div>
 
 <div align="center">
-![An Example of Geographc Features Renaming Code - Part 3](https://imgur.com/dIjTP6J.png)<br/>
+<img width="331" height="23" alt="image" src="https://github.com/user-attachments/assets/f5eb1e10-10c3-4ecb-933e-27dccb2de07f" />
+<br/>
 <i>For state_control_[region]_effects.txt</i><br/><br/>
 </div>
 <div align="center">
-![An Example of Geographc Features Renaming Code - Part 4](https://imgur.com/fCAQP7N.png)<br/>
+<img width="197" height="45" alt="image" src="https://github.com/user-attachments/assets/0658ec6d-940a-41db-aa4c-bdff3dee39d2" /><br/>
 <i>For if the English translation is used over its native name</i><br/><br/>
 </div>
 
@@ -280,10 +279,10 @@ See `CITIES IN COLONIES THAT USE A DIFFERENT LANGUAGE’S ROMANISED TRANSLITERAT
 </div>
 
 <div align="center">
-![An Example of Romanization/Transliteration Renaming Code - Part 3](https://imgur.com/QiZKoch.png)<br/>
+<img width="556" height="424" alt="image" src="https://github.com/user-attachments/assets/2d278fd5-120b-4adc-b5cd-4e28440a3894" /><br/>
 </div>
 <div align="center">
-![An Example of Romanization/Transliteration Renaming Code - Part 4](https://imgur.com/1Zlt78o.png)<br/>
+<img width="286" height="49" alt="image" src="https://github.com/user-attachments/assets/58e345c1-f46f-4478-a6ad-c8bbff7e1951" /><br/>
 <i>For states with harsh policies or states that are heavily assimilated</i><br/><br/>
 </div>
 
